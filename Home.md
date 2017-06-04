@@ -1,1 +1,1 @@
-Welcome to the notadd wiki!
+神奇，我竟然可以写wiki    -by 橡胶.D.霸气

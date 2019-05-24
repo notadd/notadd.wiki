@@ -6,7 +6,7 @@
 5.0.0-alpha1
 
 - [ ] 从 service 生成 proto 文件
-- [ ] 从 service 生成 
+- [ ] 从 service 生成 prisma 配置文件
 - [ ] 类似于 xplat 的项目 cli 构建工具
 - [ ] upms 单点登陆与权限系统
 

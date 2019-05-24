@@ -21,7 +21,7 @@
 5.0.0-alpha3
 
 - [ ] 本地对象存储
-- [ ] 定时任务
+- [ ] 定时任务 (https://github.com/miaowing/nest-schedule)
 - [ ] 添加内部工作流（基于https://github.com/danielgerlag/workflow-es）
 - [ ] 【NG】包含前端的 IP 地址管理 系统
 - [ ] 【NG】包含前端的 CMS 系统
@@ -29,13 +29,13 @@
 
 5.0.0-alpha4
 
-- [ ] 日志系统
+- [ ] 日志系统 (https://github.com/pinojs/express-pino-logger)
 - [ ] 操作记录
 - [ ] 【NG】包含前端的 日志、操作记录、定时任务 系统
 
 5.0.0-beta1
 
-- [ ] 任务通知
+- [ ] 任务通知（消息队列：https://github.com/nestjs-community/nestjs-amqp）
 - [ ] 服务监控
 - [ ] 【NG】包含前端的 任务通知和服务监控 系统
 
